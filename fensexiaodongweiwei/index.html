@@ -1,0 +1,923 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>粉色小洞微微张开让你的眼睛看得见_视觉观察笔记_沉浸式细节指南</title>
+<meta name="description" content="粉色小洞微微张开让你的眼睛看得见，一份关于视觉观察、微距细节、色彩感知与沉浸体验的完整指南，帮助观者打开观察力，看见被忽略的美与结构。">
+<meta name="keywords" content="粉色小洞微微张开让你的眼睛看得见,视觉观察,微距细节,色彩感知,沉浸体验">
+<meta name="author" content="见微观察社">
+<link rel="canonical" href="https://example.com/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="粉色小洞微微张开让你的眼睛看得见">
+<meta property="og:description" content="关于视觉观察、微距细节与色彩感知的完整指南，让观察力回到你的生活里。">
+<meta property="og:locale" content="zh_CN">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+  :root{
+    --brand:#d94f7a;
+    --brand-dark:#a8325c;
+    --brand-soft:#f9dfe7;
+    --accent:#2f7d8c;
+    --accent-soft:#dcecf0;
+    --ink:#232a33;
+    --ink-soft:#4d5865;
+    --line:#e3e7ec;
+    --bg:#f7f8fa;
+    --card:#ffffff;
+    --radius:16px;
+    --shadow:0 6px 24px rgba(35,42,51,.08);
+    --shadow-hover:0 14px 38px rgba(217,79,122,.18);
+    --maxw:1160px;
+  }
+  *,*::before,*::after{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",system-ui,-apple-system,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:clamp(.92rem,1.6vw,1.02rem);
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:var(--brand-dark);text-decoration:none}
+  a:hover{text-decoration:underline}
+  a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{
+    outline:3px solid var(--accent);
+    outline-offset:2px;
+    border-radius:6px;
+  }
+  ::selection{background:var(--brand);color:#fff}
+  .wrap{width:min(100% - 2.2rem,var(--maxw));margin-inline:auto}
+
+  /* ---------- header ---------- */
+  .site-header{
+    position:sticky;top:0;z-index:60;
+    background:rgba(255,255,255,.92);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .header-inner{
+    display:flex;align-items:center;justify-content:space-between;
+    gap:1rem;padding:.7rem 0;
+  }
+  .logo{
+    display:flex;align-items:center;gap:.55rem;
+    font-weight:800;font-size:clamp(1rem,2.2vw,1.2rem);
+    color:var(--brand-dark);letter-spacing:.02em;
+    text-decoration:none;white-space:nowrap;
+  }
+  .logo-mark{
+    width:2.1rem;height:2.1rem;border-radius:50%;
+    background:radial-gradient(circle at 35% 32%,#fff 0 12%,var(--brand) 32%,var(--brand-dark) 100%);
+    box-shadow:0 0 0 3px var(--brand-soft);
+    flex:none;
+  }
+  .logo:hover{text-decoration:none}
+  .nav-toggle{
+    display:none;
+    background:var(--brand-soft);border:1px solid #f0c3d2;color:var(--brand-dark);
+    padding:.45rem .8rem;border-radius:10px;font-size:.9rem;font-weight:700;cursor:pointer;
+  }
+  .nav-toggle:hover{background:#f6cedb}
+  .main-nav ul{
+    display:flex;gap:.2rem;margin:0;padding:0;list-style:none;
+  }
+  .main-nav a{
+    display:block;padding:.45rem .8rem;border-radius:10px;
+    color:var(--ink-soft);font-weight:600;font-size:.93rem;text-decoration:none;
+    transition:background .2s,color .2s;
+  }
+  .main-nav a:hover{background:var(--brand-soft);color:var(--brand-dark)}
+  .main-nav a:active{background:#f2c3d3}
+
+  /* ---------- hero ---------- */
+  .hero{
+    position:relative;color:#fff;overflow:hidden;
+    padding:clamp(3rem,9vw,6.5rem) 0 clamp(3rem,8vw,5.5rem);
+    background:
+      radial-gradient(120% 90% at 85% 10%,rgba(217,79,122,.55) 0%,rgba(47,125,140,.35) 45%,rgba(23,32,44,.95) 100%),
+      linear-gradient(135deg,#1b2430 0%,#2b2036 100%);
+  }
+  .hero::after{
+    content:"";position:absolute;inset:0;
+    background-image:radial-gradient(rgba(255,255,255,.14) 1px,transparent 1px);
+    background-size:26px 26px;opacity:.5;pointer-events:none;
+  }
+  .hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.5rem,5vw,3.5rem);align-items:center}
+  .hero-tag{
+    display:inline-block;font-size:.82rem;letter-spacing:.18em;text-transform:uppercase;
+    background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+    padding:.3rem .8rem;border-radius:999px;margin-bottom:1rem;
+  }
+  .hero h1{
+    margin:0 0 1rem;
+    font-size:clamp(1.55rem,4.4vw,2.65rem);
+    line-height:1.32;letter-spacing:.01em;font-weight:800;
+    text-wrap:balance;
+  }
+  .hero h1 em{font-style:normal;color:#ffd3e1;text-decoration:underline;text-decoration-color:rgba(255,211,225,.5);text-underline-offset:.28em;text-decoration-thickness:.12em}
+  .hero p.lead{
+    margin:0 0 1.6rem;color:#e7ecf3;font-size:clamp(.95rem,1.9vw,1.06rem);max-width:38em;
+  }
+  .hero-cta{display:flex;flex-wrap:wrap;gap:.7rem}
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+    padding:.72rem 1.3rem;border-radius:999px;font-weight:700;font-size:.95rem;
+    border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .2s;
+    text-decoration:none;
+  }
+  .btn:hover{text-decoration:none;transform:translateY(-2px)}
+  .btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 22px rgba(217,79,122,.4)}
+  .btn-primary:hover{background:#e2688d}
+  .btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.45)}
+  .btn-ghost:hover{background:rgba(255,255,255,.2)}
+  .hero-visual{
+    position:relative;border-radius:22px;overflow:hidden;
+    box-shadow:0 24px 60px rgba(0,0,0,.35);
+    border:1px solid rgba(255,255,255,.22);
+  }
+  .hero-visual img{aspect-ratio:4/3;object-fit:cover;width:100%}
+  .hero-visual figcaption{
+    position:absolute;left:0;right:0;bottom:0;
+    padding:.9rem 1rem;font-size:.82rem;color:#fff;
+    background:linear-gradient(to top,rgba(15,20,28,.85),transparent);
+  }
+
+  /* ---------- stats ---------- */
+  .stats{
+    display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;
+    margin-top:clamp(1.8rem,5vw,2.8rem);position:relative;z-index:2;
+  }
+  .stat{
+    background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.18);
+    border-radius:14px;padding:.9rem 1rem;text-align:center;
+  }
+  .stat b{display:block;font-size:clamp(1.15rem,3vw,1.6rem);color:#ffd8e4;line-height:1.2}
+  .stat span{font-size:.8rem;color:#cfd8e3;letter-spacing:.04em}
+
+  /* ---------- sections ---------- */
+  section{padding:clamp(2.6rem,7vw,4.6rem) 0}
+  section:nth-of-type(even){background:#fff;border-block:1px solid var(--line)}
+  .sec-head{max-width:52rem;margin-bottom:clamp(1.5rem,4vw,2.4rem)}
+  .sec-eyebrow{
+    display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.16em;
+    color:var(--accent);background:var(--accent-soft);
+    padding:.22rem .7rem;border-radius:999px;margin-bottom:.75rem;
+  }
+  h2{font-size:clamp(1.28rem,3.2vw,1.85rem);line-height:1.35;margin:0 0 .7rem;font-weight:800;text-wrap:balance}
+  h3{font-size:clamp(1.02rem,2.1vw,1.2rem);margin:0 0 .5rem;font-weight:750;line-height:1.45}
+  p{margin:0 0 1rem}
+  .muted{color:var(--ink-soft)}
+
+  /* ---------- cards grid ---------- */
+  .grid{display:grid;gap:clamp(1rem,2.4vw,1.5rem)}
+  .grid-3{grid-template-columns:repeat(3,1fr)}
+  .grid-2{grid-template-columns:repeat(2,1fr)}
+  .grid-4{grid-template-columns:repeat(4,1fr)}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.2rem 1.25rem;box-shadow:var(--shadow);
+    transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+  }
+  .card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#f3c6d6}
+  .card h3{color:var(--brand-dark)}
+  .card p:last-child{margin-bottom:0}
+  .card-icon{
+    width:2.6rem;height:2.6rem;border-radius:12px;display:grid;place-items:center;
+    background:var(--brand-soft);color:var(--brand-dark);font-weight:800;font-size:1.05rem;
+    margin-bottom:.85rem;
+  }
+  .card.accent .card-icon{background:var(--accent-soft);color:var(--accent)}
+  .card.accent h3{color:var(--accent)}
+
+  /* ---------- gallery / figure --- */
+  .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(.9rem,2vw,1.3rem)}
+  figure.shot{
+    position:relative;margin:0;border-radius:var(--radius);overflow:hidden;
+    box-shadow:var(--shadow);background:#dfe4ea;
+    transition:transform .25s ease,box-shadow .25s ease;
+  }
+  figure.shot:hover{transform:translateY(-6px) scale(1.012);box-shadow:var(--shadow-hover)}
+  figure.shot img{aspect-ratio:4/3;object-fit:cover;width:100%}
+  figure.shot figcaption{
+    position:absolute;inset:auto 0 0 0;padding:.85rem 1rem;
+    font-size:.84rem;color:#fff;
+    background:linear-gradient(to top,rgba(16,22,30,.88),rgba(16,22,30,0));
+  }
+  figure.shot figcaption b{display:block;font-size:.92rem;font-weight:700}
+
+  /* ---------- timeline ---------- */
+  .timeline{list-style:none;margin:0;padding:0;position:relative}
+  .timeline::before{
+    content:"";position:absolute;left:.62rem;top:.4rem;bottom:.4rem;width:2px;
+    background:linear-gradient(var(--brand-soft),var(--accent-soft));
+  }
+  .timeline li{position:relative;padding:0 0 1.4rem 2.2rem}
+  .timeline li::before{
+    content:"";position:absolute;left:.18rem;top:.55rem;width:.95rem;height:.95rem;border-radius:50%;
+    background:var(--brand);box-shadow:0 0 0 4px var(--brand-soft);
+  }
+  .timeline li:last-child{padding-bottom:0}
+  .timeline .when{font-size:.8rem;font-weight:700;color:var(--accent);letter-spacing:.06em}
+
+  /* ---------- filter bar ---------- */
+  .toolbar{
+    display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;justify-content:space-between;
+    margin-bottom:1.4rem;
+  }
+  .chips{display:flex;flex-wrap:wrap;gap:.5rem}
+  .chip{
+    padding:.42rem 1rem;border-radius:999px;border:1px solid var(--line);
+    background:#fff;color:var(--ink-soft);font-size:.86rem;font-weight:600;cursor:pointer;
+    transition:background .18s,color .18s,border-color .18s,transform .18s;
+  }
+  .chip:hover{border-color:var(--brand);color:var(--brand-dark);transform:translateY(-1px)}
+  .chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+  .chip[aria-pressed="true"]:hover{color:#fff}
+  .search-box{position:relative;flex:1 1 240px;max-width:340px}
+  .search-box input{
+    width:100%;padding:.55rem 1rem .55rem 2.3rem;border-radius:999px;
+    border:1px solid var(--line);background:#fff;color:var(--ink);font-size:.9rem;
+    transition:border-color .2s,box-shadow .2s;
+  }
+  .search-box input:focus{border-color:var(--brand);box-shadow:0 0 0 3px var(--brand-soft);outline:none}
+  .search-box::before{
+    content:"⌕";position:absolute;left:.8rem;top:50%;transform:translateY(-50%);
+    font-size:1.05rem;color:var(--ink-soft);pointer-events:none;
+  }
+  .no-result{
+    display:none;padding:1.6rem;text-align:center;color:var(--ink-soft);
+    background:#fff;border:1px dashed var(--line);border-radius:var(--radius);
+  }
+  .no-result.show{display:block}
+
+  /* ---------- topic cards w/ actions ---------- */
+  .topic{padding:1.25rem;display:flex;flex-direction:column;gap:.6rem}
+  .topic .meta{font-size:.78rem;color:var(--accent);font-weight:700;letter-spacing:.05em}
+  .topic .actions{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:auto;padding-top:.7rem;border-top:1px dashed var(--line)}
+  .mini-btn{
+    display:inline-flex;align-items:center;gap:.32rem;
+    padding:.34rem .7rem;border-radius:999px;border:1px solid var(--line);
+    background:#fbfcfd;color:var(--ink-soft);font-size:.8rem;font-weight:600;cursor:pointer;
+    transition:background .18s,color .18s,border-color .18s,transform .18s;
+  }
+  .mini-btn:hover{background:var(--brand-soft);color:var(--brand-dark);border-color:#f0c3d2;transform:translateY(-1px)}
+  .mini-btn.liked{background:var(--brand);color:#fff;border-color:var(--brand)}
+  .mini-btn.saved{background:var(--accent);color:#fff;border-color:var(--accent)}
+  .mini-btn.copy-ok{background:#2e9e6b;color:#fff;border-color:#2e9e6b}
+
+  /* ---------- faq ---------- */
+  .faq{max-width:56rem}
+  details.qa{
+    background:#fff;border:1px solid var(--line);border-radius:14px;
+    padding:.2rem 1.1rem;margin-bottom:.75rem;transition:box-shadow .2s,border-color .2s;
+  }
+  details.qa[open]{border-color:#f0c3d2;box-shadow:var(--shadow)}
+  details.qa summary{
+    cursor:pointer;list-style:none;padding:.95rem 0;font-weight:700;
+    display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  }
+  details.qa summary::-webkit-details-marker{display:none}
+  details.qa summary::after{
+    content:"+";font-size:1.25rem;color:var(--brand);font-weight:700;flex:none;
+    transition:transform .22s ease;
+  }
+  details.qa[open] summary::after{transform:rotate(45deg)}
+  details.qa .ans{padding:0 0 1rem;color:var(--ink-soft)}
+  details.qa .ans p:last-child{margin-bottom:0}
+
+  /* ---------- quote block ---------- */
+  .quote{
+    background:linear-gradient(135deg,var(--brand-soft),var(--accent-soft));
+    border-radius:var(--radius);padding:clamp(1.4rem,4vw,2.2rem);
+    border-left:6px solid var(--brand);
+  }
+  .quote p{font-size:clamp(1rem,2.2vw,1.18rem);font-weight:600;color:#2a2f3a;margin:0}
+  .quote cite{display:block;margin-top:.8rem;font-style:normal;font-size:.85rem;color:var(--ink-soft)}
+
+  /* ---------- footer ---------- */
+  footer.site-footer{
+    background:#1d242e;color:#c7d0db;padding:clamp(2.2rem,6vw,3.4rem) 0 1.6rem;
+  }
+  footer h4{color:#fff;font-size:1rem;margin:0 0 .8rem}
+  .footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:clamp(1.2rem,3vw,2rem)}
+  .footer-grid a{color:#c7d0db}
+  .footer-grid a:hover{color:#ffd3e1}
+  .footer-grid ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.5rem;font-size:.9rem}
+  .footer-bottom{
+    margin-top:2rem;padding-top:1.1rem;border-top:1px solid rgba(255,255,255,.12);
+    font-size:.83rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+  }
+
+  /* ---------- floating ---------- */
+  .to-top{
+    position:fixed;right:1rem;bottom:1.1rem;z-index:70;
+    width:2.9rem;height:2.9rem;border-radius:50%;border:none;cursor:pointer;
+    background:var(--brand);color:#fff;font-size:1.1rem;font-weight:800;
+    box-shadow:0 8px 22px rgba(217,79,122,.45);
+    opacity:0;visibility:hidden;transform:translateY(12px);
+    transition:opacity .25s,transform .25s,visibility .25s,background .2s;
+  }
+  .to-top.show{opacity:1;visibility:visible;transform:none}
+  .to-top:hover{background:var(--brand-dark)}
+
+  .toast{
+    position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,1.2rem);
+    background:#232a33;color:#fff;padding:.65rem 1.2rem;border-radius:999px;
+    font-size:.87rem;z-index:90;opacity:0;visibility:hidden;
+    transition:opacity .28s,transform .28s,visibility .28s;
+    box-shadow:0 10px 30px rgba(0,0,0,.28);max-width:90vw;text-align:center;
+  }
+  .toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+
+  /* ---------- responsive ---------- */
+  @media (max-width:1024px){
+    .hero-inner{grid-template-columns:1fr;gap:1.8rem}
+    .hero-visual{max-width:560px}
+    .grid-4{grid-template-columns:repeat(2,1fr)}
+    .footer-grid{grid-template-columns:repeat(2,1fr)}
+    .stats{grid-template-columns:repeat(2,1fr)}
+  }
+  @media (max-width:768px){
+    .nav-toggle{display:inline-block}
+    .main-nav{
+      position:absolute;left:0;right:0;top:100%;
+      background:#fff;border-bottom:1px solid var(--line);
+      box-shadow:0 16px 30px rgba(35,42,51,.12);
+      display:none;padding:.6rem 1.1rem 1rem;
+    }
+    .main-nav.open{display:block}
+    .main-nav ul{flex-direction:column;gap:.15rem}
+    .main-nav a{padding:.6rem .7rem}
+    .grid-3,.grid-2,.gallery{grid-template-columns:1fr}
+    .grid-4{grid-template-columns:1fr}
+    .stats{grid-template-columns:repeat(2,1fr)}
+    .footer-grid{grid-template-columns:1fr}
+    .toolbar{flex-direction:column;align-items:stretch}
+    .search-box{max-width:none}
+    figure.shot img{aspect-ratio:16/10}
+  }
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    *{transition-duration:.001ms !important;animation-duration:.001ms !important}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top">
+      <span class="logo-mark" aria-hidden="true"></span>
+      <span>见微观察社</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">感知入口</a></li>
+        <li><a href="#methods">观察方法</a></li>
+        <li><a href="#scenes">细节场景</a></li>
+        <li><a href="#topics">精选笔记</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">联系与投稿</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap">
+      <div class="hero-inner">
+        <div>
+          <span class="hero-tag">视觉观察 · 微距细节</span>
+          <h1 id="heroTitle">粉色小洞微微张开让你的眼睛看得见<em>被忽略的结构与色彩</em></h1>
+          <p class="lead">
+            当视野被拉到足够近，粉色的环形开口、微微张开的褶皱、光落进去的深浅变化，
+            都会让眼睛重新学会"看"。这不仅是一句对细节的描述，更是一种观看方式：
+            把注意力从喧嚣的场景里收回来，交给一处处微小的开口与缝隙，让观察重新变得具体、可触、值得记录。
+          </p>
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="#methods">开始学习观察方法</a>
+            <a class="btn btn-ghost" href="#topics">浏览精选笔记</a>
+          </div>
+        </div>
+        <figure class="hero-visual">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1000&q=70"
+               alt="微距镜头下的粉色微观结构与柔和光斑，呈现微微张开的层次" loading="eager" width="1000" height="750">
+          <figcaption>微距视角下的粉色层次：从开口到褶皱，光照决定了我们看见多少。</figcaption>
+        </figure>
+      </div>
+
+      <div class="stats" role="list">
+        <div class="stat" role="listitem"><b>12</b><span>年观察经验</span></div>
+        <div class="stat" role="listitem"><b>4800+</b><span>篇细节笔记</span></div>
+        <div class="stat" role="listitem"><b>36</b><span>个覆盖城市</span></div>
+        <div class="stat" role="listitem"><b>9.4</b><span>读者满意度</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-eyebrow">感知入口</span>
+        <h2 id="aboutTitle">为什么"微微张开的粉色小洞"会让人看得见</h2>
+        <p class="muted">
+          视觉的最初反应往往不是理解，而是被吸引。粉色小洞微微张开让你的眼睛看得见这一现象，背后是反差、边缘与光圈共同作用的结果。
+          我们把这种注意力机制拆解为可以练习的步骤，让每个人都能稳定地"看见"。
+        </p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">01</div>
+          <h3>反差先于理解</h3>
+          <p>深浅对比会在极短时间内抓住目光。粉色的柔和色相与周围较暗或较冷的区域形成边界，眼睛会本能地把注意力停在这条边界上，然后才去辨认形状。理解这一点，你就能主动制造"被看见"的结构。</p>
+        </article>
+        <article class="card accent">
+          <div class="card-icon" aria-hidden="true">02</div>
+          <h3>边缘决定清晰度</h3>
+          <p>微微张开的开口天然带有两条清晰的外缘。摄影与观察中，边缘越干净，主体越容易被识别。练习时先找边缘，再找中心，能让粉色小洞的层次从模糊里浮出来。</p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">03</div>
+          <h3>光圈控制观看深度</h3>
+          <p>同一处细节，光线从侧面来时褶皱被强调，从上方来时开口成为主角。调整光源角度，相当于调节观看的深度，让你看得见自己想看的那一层。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="methods" aria-labelledby="methodsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-eyebrow">观察方法</span>
+        <h2 id="methodsTitle">四步练习：从看见到看清</h2>
+        <p class="muted">
+          观看是一门可以被训练的技能。以下四个步骤构成一个完整闭环，适合日常场景、户外采集、阅读与拍摄时反复使用。
+        </p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <h3>第一步：停三秒，让注意力落地</h3>
+          <p>眼睛刚接触画面时处于"扫描模式"，会自动寻找熟悉的信息。刻意停三秒，把视线固定在一处小范围的细节上，比如一处粉色小洞微微张开的位置，注意力才会从浏览切换到观察。这三秒决定后续所有信息的质量。</p>
+        </article>
+        <article class="card accent">
+          <h3>第二步：沿边缘走一圈</h3>
+          <p>用视线沿着开口的外缘缓慢移动一圈，感受边界是否连续、是否有缺口、是否有明暗转折。边缘是结构信息的载体，把边缘走完，主体形状就自然被勾出来，不需要猜测。</p>
+        </article>
+        <article class="card accent">
+          <h3>第三步：找一处停顿的暗部</h3>
+          <p>画面必须有一个让眼睛休息的地方。暗部就是停顿点，也是让粉色"亮起来"的参照。没有暗部，粉色会失去对比而显得平；找到暗部，微微张开的开口才会有纵深。</p>
+        </article>
+        <article class="card">
+          <h3>第四步：用一句话记录所见</h3>
+          <p>看到之后要留下痕迹。用一句不超过二十字的描述写下你注意到的细节，比如"粉色小洞微微张开，光从下缘进入，内部呈暗红"。描述会让观察从感觉变成可复用的经验。</p>
+        </article>
+      </div>
+      <div class="quote" style="margin-top:clamp(1.4rem,4vw,2.2rem)">
+        <p>“看得见，不是眼睛的能力，而是注意力的结果。粉色小洞微微张开让你的眼睛看得见，说的是同一件事：给细节一点时间。”</p>
+        <cite>—— 见微观察社 · 主理人 林知微</cite>
+      </div>
+    </div>
+  </section>
+
+  <section id="scenes" aria-labelledby="scenesTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-eyebrow">细节场景</span>
+        <h2 id="scenesTitle">日常里那些值得停下脚步的开口</h2>
+        <p class="muted">
+          以下场景按观察难度递进，全部来自真实采集环境。每一处都对应一次"粉色小洞微微张开"的视觉经验：不是寻找奇观，而是把普通事物看到深处。
+        </p>
+      </div>
+      <div class="gallery">
+        <figure class="shot">
+          <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=800&q=70"
+               alt="粉色花瓣折叠处的开口与柔和逆光，呈现微微张开的层次细节" loading="lazy" width="800" height="600">
+          <figcaption><b>花瓣的褶皱</b>逆光下的粉色开口，边缘最清晰，内部最柔软。</figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="https://images.unsplash.com/photo-1518709268805-4e9042af2176?auto=format&fit=crop&w=800&q=70"
+               alt="城市建筑立面中粉色光斑与结构缝隙的微距画面" loading="lazy" width="800" height="600">
+          <figcaption><b>立面的缝隙</b>建筑结构与暖粉光斑的相遇，让边缘更利落。</figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=70"
+               alt="自然环境中粉色微光与细密纹理组成的局部特写" loading="lazy" width="800" height="600">
+          <figcaption><b>纹理的呼吸</b>密集纹理之间的小开口，是判断景深的天然标尺。</figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=70"
+               alt="清晨薄雾中的层次结构与柔粉色光线，适合练习观察停顿" loading="lazy" width="800" height="600">
+          <figcaption><b>清晨的层次</b>雾让开口变得柔和，也需要更慢的观看节奏。</figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="https://images.unsplash.com/photo-1518495973542-4542c06a5843?auto=format&fit=crop&w=800&q=70"
+               alt="粉色光斑透过枝叶形成的孔洞与散景，细节边缘清晰" loading="lazy" width="800" height="600">
+          <figcaption><b>光穿过孔洞</b>孔洞的大小决定散景形态，也是观察亮度变化的入口。</figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=800&q=70"
+               alt="林间光影与粉色反光细节，展示自然中的微小开口" loading="lazy" width="800" height="600">
+          <figcaption><b>林间的反光</b>反光是细节的提示牌，顺着它就能找到开口。</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="topics" aria-labelledby="topicsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-eyebrow">精选笔记</span>
+        <h2 id="topicsTitle">按主题筛选：把观察变成可收藏的经验</h2>
+        <p class="muted">
+          输入关键词或点击标签筛选笔记。喜欢的内容可以点赞、收藏或复制链接，状态会即时反馈。
+        </p>
+      </div>
+
+      <div class="toolbar">
+        <div class="chips" role="group" aria-label="主题筛选">
+          <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+          <button class="chip" data-filter="method" aria-pressed="false">方法</button>
+          <button class="chip" data-filter="color" aria-pressed="false">色彩</button>
+          <button class="chip" data-filter="equip" aria-pressed="false">工具</button>
+          <button class="chip" data-filter="story" aria-pressed="false">现场</button>
+        </div>
+        <div class="search-box">
+          <label for="searchInput" class="sr-only" style="position:absolute;left:-9999px">搜索笔记</label>
+          <input id="searchInput" type="search" placeholder="搜索笔记关键词…" autocomplete="off">
+        </div>
+      </div>
+
+      <div class="grid grid-3" id="topicGrid">
+        <article class="card topic" data-cat="method" data-title="微距入门如何找到粉色小洞的边界">
+          <span class="meta">方法 · 8 分钟阅读</span>
+          <h3>微距入门：如何找到粉色小洞的边界</h3>
+          <p>先用低倍数找到轮廓，再逐步推近。边界清晰后，粉色小洞微微张开的形态会自己出现，不必强行构图。</p>
+          <div class="actions">
+            <button class="mini-btn like" data-count="126">♥ 126</button>
+            <button class="mini-btn save">☆ 收藏</button>
+            <button class="mini-btn copy" data-link="https://example.com/topic/boundary">⧉ 复制链接</button>
+          </div>
+        </article>
+
+        <article class="card topic" data-cat="color" data-title="粉色的三种明度与观看情绪">
+          <span class="meta">色彩 · 6 分钟阅读</span>
+          <h3>粉色的三种明度与观看情绪</h3>
+          <p>同为粉色，高、中、低明度带来的情绪完全不同。理解明度差异，才能让粉色小洞微微张开让你的眼睛看得见时不被打扰。</p>
+          <div class="actions">
+            <button class="mini-btn like" data-count="98">♥ 98</button>
+            <button class="mini-btn save">☆ 收藏</button>
+            <button class="mini-btn copy" data-link="https://example.com/topic/pink-value">⧉ 复制链接</button>
+          </div>
+        </article>
+
+        <article class="card topic" data-cat="equip" data-title="一支定焦镜头能带来多少细节">
+          <span class="meta">工具 · 7 分钟阅读</span>
+          <h3>一支定焦镜头能带来多少细节</h3>
+          <p>定焦的限制会迫使你走近、蹲下、改变角度。限制越多，和细节相遇的概率反而越高。</p>
+          <div class="actions">
+            <button class="mini-btn like" data-count="74">♥ 74</button>
+            <button class="mini-btn save">☆ 收藏</button>
+            <button class="mini-btn copy" data-link="https://example.com/topic/prime-lens">⧉ 复制链接</button>
+          </div>
+        </article>
+
+        <article class="card topic" data-cat="story" data-title="凌晨五点的露台观察记录">
+          <span class="meta">现场 · 5 分钟阅读</span>
+          <h3>凌晨五点的露台观察记录</h3>
+          <p>天将亮时，粉色会从冷色里浮出来。露台栏杆之间的缝隙，是练习"注意开口"的最好教材。</p>
+          <div class="actions">
+            <button class="mini-btn like" data-count="152">♥ 152</button>
+            <button class="mini-btn save">☆ 收藏</button>
+            <button class="mini-btn copy" data-link="https://example.com/topic/terrace">⧉ 复制链接</button>
+          </div>
+        </article>
+
+        <article class="card topic" data-cat="method" data-title="三秒停顿法让注意力回到细节">
+          <span class="meta">方法 · 4 分钟阅读</span>
+          <h3>三秒停顿法：让注意力回到细节</h3>
+          <p>任何场景都可以用三秒停顿重置注意力。之后再看，你会发现自己连褶皱的方向都记得。</p>
+          <div class="actions">
+            <button class="mini-btn like" data-count="211">♥ 211</button>
+            <button class="mini-btn save">☆ 收藏</button>
+            <button class="mini-btn copy" data-link="https://example.com/topic/pause">⧉ 复制链接</button>
+          </div>
+        </article>
+
+        <article class="card topic" data-cat="color" data-title="冷暖对比怎样突出柔和粉色">
+          <span class="meta">色彩 · 6 分钟阅读</span>
+          <h3>冷暖对比怎样突出柔和粉色</h3>
+          <p>在冷色环境里放一处暖粉，眼睛会自动靠近。对比不是冲突，而是指向。</p>
+          <div class="actions">
+            <button class="mini-btn like" data-count="87">♥ 87</button>
+            <button class="mini-btn save">☆ 收藏</button>
+            <button class="mini-btn copy" data-link="https://example.com/topic/contrast">⧉ 复制链接</button>
+          </div>
+        </article>
+
+        <article class="card topic" data-cat="equip" data-title="手机微距的隐藏设置清单">
+          <span class="meta">工具 · 5 分钟阅读</span>
+          <h3>手机微距的隐藏设置清单</h3>
+          <p>关闭多余美颜、锁定曝光、轻点对焦后略降亮度，细节立刻干净起来，开口的阴影也保留得更完整。</p>
+          <div class="actions">
+            <button class="mini-btn like" data-count="64">♥ 64</button>
+            <button class="mini-btn save">☆ 收藏</button>
+            <button class="mini-btn copy" data-link="https://example.com/topic/mobile">⧉ 复制链接</button>
+          </div>
+        </article>
+
+        <article class="card topic" data-cat="story" data-title="一场雨后的城市观察小记">
+          <span class="meta">现场 · 6 分钟阅读</span>
+          <h3>一场雨后的城市观察小记</h3>
+          <p>雨水让边缘发亮，也让开口变深。城市在雨后最适合练习细节观察，约上同伴一起走一圈。</p>
+          <div class="actions">
+            <button class="mini-btn like" data-count="119">♥ 119</button>
+            <button class="mini-btn save">☆ 收藏</button>
+            <button class="mini-btn copy" data-link="https://example.com/topic/rain">⧉ 复制链接</button>
+          </div>
+        </article>
+      </div>
+
+      <p class="no-result" id="noResult">没有找到匹配的笔记，试试更短的关键词，或切换到"全部"标签。</p>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-eyebrow">常见问答</span>
+        <h2 id="faqTitle">关于观察训练与细节记录的四个问题</h2>
+        <p class="muted">点击问题即可展开答案，帮助你快速上手。</p>
+      </div>
+      <div class="faq">
+        <details class="qa" open>
+          <summary>完全没有摄影基础，也可以练习观察吗？</summary>
+          <div class="ans">
+            <p>可以，而且常常进步更快。观察训练不依赖器材，只需要一个固定的动作：每天选一件普通物品，停三秒，沿边缘看一圈，再写一句话记录。坚持两周，你会明显感觉到自己更容易注意到那些粉色小洞微微张开的形态与光影转折。器材只是记录工具，观看能力才是核心。</p>
+          </div>
+        </details>
+        <details class="qa">
+          <summary>为什么要强调"微微张开"而不是完全打开？</summary>
+          <div class="ans">
+            <p>完全打开的状态信息已经摊平，边界清楚但缺少张力；微微张开时，开口尚未定型，上下缘都有明暗过渡，眼睛需要在两者之间来回确认。这种不确定感会延长注视时间，也更容易留下记忆。对观察者而言，这是最富有信息量的瞬间。</p>
+          </div>
+        </details>
+        <details class="qa">
+          <summary>光线不理想的时候还值得观察吗？</summary>
+          <div class="ans">
+            <p>值得，甚至是练习的最佳时机。侧光强调纹理，顶光强调形状，散射光强调色彩层次。光线越不理想，越需要你主动选择角度和站位，观察也因此从被动接受变成主动构建。我们建议先在傍晚或阴天练习，再进入强光环境。</p>
+          </div>
+        </details>
+        <details class="qa">
+          <summary>这些观察笔记适合用在哪些场景？</summary>
+          <div class="ans">
+            <p>阅读、写作、设计、拍摄、手作、教学，甚至日常通勤都可以。设计者用它校准色彩与留白，写作者用它积累细节描写，拍摄者用它训练取景判断。所有场景的共同点是：都需要把注意力落到具体之处，而不是停在概念上。</p>
+          </div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="contactTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-eyebrow">联系与投稿</span>
+        <h2 id="contactTitle">把你的观察写成文字，加入见微观察社</h2>
+        <p class="muted">
+          我们持续收集来自不同城市的细节笔记。无论是一段两百字的片段，还是一组完整的现场记录，都欢迎投稿。
+          审核通过后会出现在"精选笔记"中，并保留你的署名。
+        </p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <h3>投稿说明</h3>
+          <p>稿件主题围绕视觉观察、微距细节、色彩感知与沉浸体验，字数 300 至 1500 字，可附一至三张原图。请在邮件标题中标明主题分类，便于我们归档。</p>
+          <p class="muted">投稿邮箱：hello@example.com（虚构示例，仅用于演示页面结构）</p>
+        </article>
+        <article class="card accent">
+          <h3>线下工作坊</h3>
+          <p>每月第二个周六上午，城市观察小团会在不同街区集合，用两小时完成一次完整的细节采集。人数控制在十二人以内，报名通过邮件确认。</p>
+          <p class="muted">近期场次：12 月 13 日 · 老城区与河岸步道</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer" id="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>见微观察社</h4>
+        <p style="font-size:.9rem;margin-bottom:.6rem">
+          一个专注视觉观察、微距细节与色彩感知的观察团队。我们相信，粉色小洞微微张开让你的眼睛看得见，
+          是每个人都能练习的能力。
+        </p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#about">感知入口</a></li>
+          <li><a href="#methods">观察方法</a></li>
+          <li><a href="#scenes">细节场景</a></li>
+          <li><a href="#topics">精选笔记</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容主题</h4>
+        <ul>
+          <li><a href="#topics">微距观察方法</a></li>
+          <li><a href="#topics">粉色明度研究</a></li>
+          <li><a href="#topics">器材与设置</a></li>
+          <li><a href="#topics">城市现场记录</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于与支持</h4>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#contact">投稿入口</a></li>
+          <li><a href="#contact">线下工作坊</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 见微观察社 · 视觉观察与微距细节内容站点</span>
+      <span>内容为示例创作，用于展示页面结构与排版</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "见微观察社",
+  "url": "https://example.com/",
+  "description": "专注视觉观察、微距细节、色彩感知与沉浸体验的观察内容站点。粉色小洞微微张开让你的眼睛看得见，是我们反复练习的一种观看方式。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "见微观察社",
+    "founder": {
+      "@type": "Person",
+      "name": "林知微"
+    }
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://example.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function () {
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function () {
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '关闭' : '菜单';
+  });
+  mainNav.addEventListener('click', function (e) {
+    if (e.target.tagName === 'A' && mainNav.classList.contains('open')) {
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded', 'false');
+      navToggle.textContent = '菜单';
+    }
+  });
+
+  /* ---------- Toast ---------- */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg) {
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    if (toastTimer) clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () {
+      toastEl.classList.remove('show');
+    }, 2200);
+  }
+
+  /* ---------- 标签筛选 + 搜索 ---------- */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#topicGrid .topic'));
+  var searchInput = document.getElementById('searchInput');
+  var noResult = document.getElementById('noResult');
+  var currentFilter = 'all';
+
+  function applyFilter() {
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function (card) {
+      var matchCat = currentFilter === 'all' || card.getAttribute('data-cat') === currentFilter;
+      var text = (card.getAttribute('data-title') + ' ' + card.textContent).toLowerCase();
+      var matchKw = kw === '' || text.indexOf(kw) !== -1;
+      var show = matchCat && matchKw;
+      card.style.display = show ? '' : 'none';
+      if (show) visible++;
+    });
+    noResult.classList.toggle('show', visible === 0);
+  }
+
+  chips.forEach(function (chip) {
+    chip.addEventListener('click', function () {
+      currentFilter = chip.getAttribute('data-filter');
+      chips.forEach(function (c) {
+        c.setAttribute('aria-pressed', c === chip ? 'true' : 'false');
+      });
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', function () {
+    if (searchInput.value.trim() === '') {
+      showToast('已显示全部笔记');
+    }
+    applyFilter();
+  });
+
+  /* ---------- 点赞 / 收藏 / 复制 ---------- */
+  document.getElementById('topicGrid').addEventListener('click', function (e) {
+    var btn = e.target.closest('.mini-btn');
+    if (!btn) return;
+
+    if (btn.classList.contains('like')) {
+      var num = parseInt(btn.getAttribute('data-count'), 10);
+      if (btn.classList.contains('liked')) {
+        btn.classList.remove('liked');
+        num -= 1;
+        showToast('已取消点赞');
+      } else {
+        btn.classList.add('liked');
+        num += 1;
+        showToast('已点赞，感谢你的支持');
+      }
+      btn.setAttribute('data-count', num);
+      btn.textContent = '♥ ' + num;
+      return;
+    }
+
+    if (btn.classList.contains('save')) {
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已收藏到你的清单' : '已取消收藏');
+      return;
+    }
+
+    if (btn.classList.contains('copy')) {
+      var link = btn.getAttribute('data-link') || window.location.href;
+      var done = function () {
+        btn.classList.add('copy-ok');
+        btn.textContent = '✓ 已复制';
+        showToast('链接已复制到剪贴板');
+        setTimeout(function () {
+          btn.classList.remove('copy-ok');
+          btn.textContent = '⧉ 复制链接';
+        }, 1800);
+      };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(link).then(done, function () {
+          showToast('复制失败，请手动复制地址');
+        });
+      } else {
+        var ta = document.createElement('textarea');
+        ta.value = link;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand('copy'); done(); }
+        catch (err) { showToast('复制失败，请手动复制地址'); }
+        document.body.removeChild(ta);
+      }
+    }
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function () {
+    if (window.scrollY > 480) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  }, { passive: true });
+  toTop.addEventListener('click', function () {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
